@@ -70,6 +70,35 @@ npm install
 
 4. **Run the Development Server**
 
+```bash
+npm start
+```
+
+
+This will start the local server at `http://localhost:3000` and open up the website in your default web browser.
+
+## Contributing
+
+We welcome contributions from everyone. Please read our [CONTRIBUTING.md](CONTRIBUTING.md) file for details on how to submit changes and how to get your pull requests reviewed and merged.
+
+## Support
+
+If you have any questions or need help with setting up or contributing to SlowYou.net, please feel free to open an issue here on GitHub.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+
+## Acknowledgments
+
+- Thanks to all the contributors who spend time to improve this community-driven project.
+- Special thanks to our partners and everyone who supports the SlowYou initiative.
+
+We hope you enjoy navigating and contributing to SlowYou.net!
+
+
+
+
 
 
 
