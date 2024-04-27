@@ -87,7 +87,9 @@ If you have any questions or need help with setting up or contributing to SlowYo
 
 ## License
 
-This project is licensed under the MIT License - see the [[licence.md](licence.md) file for details.
+This project is licensed under the MIT License - see the [Licence file](https://github.com/torarnehave1/slowyou.net?tab=License-1-ov-file#) file for details.
+
+
 
 ## Acknowledgments
 
